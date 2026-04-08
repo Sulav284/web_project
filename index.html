@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StockVault — Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="container">
+
+  <h1>StockVault</h1>
+
+
+  <form id="addForm">
+    <input id="symbolInput" type="text" placeholder="Symbol (ILI)" required />
+    <input id="qtyInput" type="number" placeholder="Quantity" step="any" required />
+    <button type="submit">Add</button>
+  </form>
+
+  <h2>Portfolio</h2>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Symbol</th>
+        <th>Company</th>
+        <th>Qty</th>
+        <th>LTP</th>
+        <th>Value</th>
+        <th></th>
+      
+      </tr>
+    </thead>
+
+    <tbody id="portfolioBody">
+      <tr id="emptyRow">
+        <td colspan="6">No stocks added</td>
+      </tr>
+    </tbody>
+  </table>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
